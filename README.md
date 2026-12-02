@@ -2,6 +2,8 @@
 
 A small, working version of an AI support agent for a Shopify-style store: a customer chats in the storefront widget, an agent resolves the ticket with tools, risky changes wait for the customer to confirm them, and anything the agent can't or shouldn't finish lands in a human inbox with a summary.
 
+**Live demo:** https://support-agent-demo-yi8e.onrender.com (free hosting, so the first load can take ~30 seconds while the server wakes up; runs in demo mode).
+
 The store, **Northwind Roasters**, is made up: a specialty coffee shop with a few products, two customers, some orders and coffee subscriptions.
 
 ![Order lookup with the agent trace](docs/02-order-tracking-trace.png)
