@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Agentic customer support demo: a tool-calling agent with secure actions, a live trace and a human-handoff inbox." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Northwind Support Agent</title>
+    <script>
+      try {
+        var t = localStorage.getItem('nw-theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
